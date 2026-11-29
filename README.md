@@ -269,10 +269,19 @@ Bunlar sözle değil, depoyla kazanıldı: 2026 Nisan'da ilk satır kodla başla
 | 🔐 | **Güvenlik odaklı** — rol bazlı yetki, 3 hatalı giriş kilidi, JWT | Kas 2026 |
 | 📊 | **Veri analitiği** — RFM segmentasyonu, satış & kredi riski tahmini | Kas 2026 |
 | 🌍 | **Topluluk** — 47 takipçi, 50 takip | 2026 |
+| 💎 | **Elmas mimar** — 4 premium proje, 20 özgün görsel, 4 elmas rozet; lint + build 0 / 0 | Kas 2026 |
 
 </td>
 </tr>
 </table>
+
+<div align="center">
+
+<img src="docs/badge-diamond-premium.svg" alt="Elmas Mimar — Enes Öztürk kazanılmış başarı rozeti" width="620" />
+
+<sub>💎 Yeni kazanılan rozet — dört premium projeden 20 özgün görsel ve dört ayrı elmas imza; her biri lint + build doğrulamasından geçti</sub>
+
+</div>
 
 <div align="center">
 
