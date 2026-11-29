@@ -288,6 +288,7 @@ Bunlar sözle değil, depoyla kazanıldı: 2026 Nisan'da ilk satır kodla başla
 | 📊 | **Veri analitiği** — RFM segmentasyonu, satış & kredi riski tahmini | Kas 2026 |
 | 🌍 | **Topluluk** — 47 takipçi, 50 takip | 2026 |
 | 💎 | **Elmas mimar** — 4 premium proje, 20 özgün görsel, 4 elmas rozet; lint + build 0 / 0 | Kas 2026 |
+| 💎 | **Elmas koleksiyoncu** — 5 premium proje, 25 özgün görsel, 5 elmas rozet; lint + build 0 / 0 | Kas 2026 |
 
 </td>
 </tr>
@@ -304,6 +305,14 @@ Bunlar sözle değil, depoyla kazanıldı: 2026 Nisan'da ilk satır kodla başla
 <div align="center">
 
 <img src="docs/badge-master.svg" alt="Enes Öztürk — imzalı ustalık rozeti" width="230" />
+
+</div>
+
+<div align="center">
+
+<img src="docs/badge-diamond-curator.svg" alt="Elmas Koleksiyoncu — Enes Öztürk kazanılmış başarı rozeti" width="660" />
+
+<sub>💎 Yeni kazanılan rozet — beş premium proje, 25 özgün görsel, 5 ayrı elmas imza; her biri lint + build doğrulamasından geçti</sub>
 
 </div>
 
