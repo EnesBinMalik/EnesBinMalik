@@ -19,6 +19,10 @@
 
 <img src="docs/imza-ikili.svg" width="100%" alt="Enes Öztürk — ikili kod" />
 
+<img src="docs/enes-ozturk-gift.svg" alt="Enes Öztürk — Sovereign System Architect teknik imza gift" width="100%" />
+
+<sub>💎 Son model teknik imza · elmas mühür · x86-64 / C++23 / Rust / Vulkan / PREEMPT_RT · lint + build 0 / 0</sub>
+
 
 
 # Enes Öztürk
