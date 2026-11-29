@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" role="img" aria-label="Elmas Mimar basari rozeti - Enes Ozturk">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111c"/>
+      <stop offset="1" stop-color="#10263a"/>
+    </linearGradient>
+    <linearGradient id="dia" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7de3ff"/>
+      <stop offset="0.52" stop-color="#e8c46a"/>
+      <stop offset="1" stop-color="#ffb347"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7de3ff"/>
+      <stop offset="1" stop-color="#e8c46a"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="756" height="296" rx="22" fill="url(#bg)" stroke="url(#edge)" stroke-width="3"/>
+  <rect x="11" y="11" width="738" height="278" rx="16" fill="none" stroke="#ffffff" stroke-opacity="0.10"/>
+
+  <g stroke="#7de3ff" stroke-opacity="0.10" stroke-width="1">
+    <path d="M0 60H760M0 120H760M0 180H760M0 240H760"/>
+    <path d="M60 0V300M120 0V300M180 0V300M240 0V300"/>
+  </g>
+
+  <polygon points="118,44 206,150 118,256 30,150" fill="none" stroke="url(#edge)" stroke-width="3"/>
+  <polygon points="118,62 192,150 118,238 44,150" fill="url(#dia)"/>
+  <polygon points="118,80 176,150 118,220 60,150" fill="#0a1626"/>
+  <polygon points="118,90 168,150 118,210 68,150" fill="none" stroke="#7de3ff" stroke-opacity="0.55" stroke-width="1.5"/>
+  <text x="118" y="162" text-anchor="middle" font-family="Georgia, serif" font-size="46" font-weight="bold" fill="#e8c46a">EÖ</text>
+
+  <g fill="#7de3ff">
+    <polygon points="118,28 124,36 118,44 112,36"/>
+    <polygon points="118,256 124,264 118,272 112,264"/>
+    <polygon points="14,150 20,158 14,166 8,158"/>
+    <polygon points="222,150 228,158 222,166 216,158"/>
+  </g>
+  <g fill="#e8c46a">
+    <polygon points="70,96 75,103 70,110 65,103"/>
+    <polygon points="166,190 171,197 166,204 161,197"/>
+  </g>
+
+  <text x="258" y="76" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="bold" fill="#e8c46a">ELMAS MİMAR</text>
+  <text x="260" y="106" font-family="Consolas, monospace" font-size="14" fill="#7de3ff" letter-spacing="1.4">DIAMOND ARCHITECT · PREMIUM SERIES</text>
+  <path d="M260 122H520" stroke="url(#edge)" stroke-width="2"/>
+
+  <text x="260" y="160" font-family="Segoe UI, Arial, sans-serif" font-size="19" fill="#f2f5f8">4 premium proje · 5'er görsel · 4 elmas rozet</text>
+  <text x="260" y="189" font-family="Consolas, monospace" font-size="15" fill="#9fb3c8">lint + build: 0 / 0 · sayfa hatası: 0</text>
+
+  <text x="260" y="228" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="bold" fill="#ffffff">ENES ÖZTÜRK</text>
+  <text x="260" y="254" font-family="Consolas, monospace" font-size="13" fill="#e8c46a" fill-opacity="0.85">© 2026 · TÜM HAKLAR SAKLIDIR</text>
+
+  <g fill="none" stroke="#e8c46a" stroke-opacity="0.8" stroke-width="2">
+    <polygon points="700,214 714,230 700,246 686,230"/>
+    <polygon points="700,220 708,230 700,240 692,230"/>
+  </g>
+</svg>
