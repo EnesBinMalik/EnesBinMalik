@@ -145,6 +145,48 @@
 ---
 
 
+## 💎 Elmas Premium Seri
+
+<div align="center">
+<sub>Özel olarak seçilmiş dört premium proje · her biri farklı elmas logolu rozet ve beş ayrı görselle · Enes Öztürk imzalı hediye / featured</sub>
+
+<table>
+<tr>
+<td align="center" width="50%">
+<a href="https://github.com/EnesBinMalik/kayseri-sovereign-enes-ozturk"><img src="https://raw.githubusercontent.com/EnesBinMalik/kayseri-sovereign-enes-ozturk/main/docs/01-kapak.png" width="400" alt="KAYSERİ SOVEREIGN v1.0 — Enes Öztürk elmas imzalı kapak" /></a><br/>
+💎 <b>KAYSERİ SOVEREIGN v1.0</b><br/>
+<sub>Erciyes'ten Kültepe'ye · 20 modül · 200 özellik</sub><br/>
+<sub><a href="https://github.com/EnesBinMalik/kayseri-sovereign-enes-ozturk">kaynak</a> · <img src="https://raw.githubusercontent.com/EnesBinMalik/kayseri-sovereign-enes-ozturk/main/docs/rozet-enes-ozturk.png" width="150" alt="Elmas imza rozeti" /></sub>
+</td>
+<td align="center" width="50%">
+<a href="https://github.com/EnesBinMalik/enes-sovereign-os-v3-workstation"><img src="https://raw.githubusercontent.com/EnesBinMalik/enes-sovereign-os-v3-workstation/main/docs/01-kapak.png" width="400" alt="SOVEREIGN OS v3.0 — Enes Öztürk elmas imzalı kapak" /></a><br/>
+💎 <b>SOVEREIGN OS v3.0</b><br/>
+<sub>RT çekirdek · EnesFS · Vulkan 3D çalışma istasyonu</sub><br/>
+<sub><a href="https://github.com/EnesBinMalik/enes-sovereign-os-v3-workstation">kaynak</a> · <img src="https://raw.githubusercontent.com/EnesBinMalik/enes-sovereign-os-v3-workstation/main/docs/rozet-enes-ozturk.png" width="150" alt="Elmas imza rozeti" /></sub>
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+<a href="https://github.com/EnesBinMalik/enes-sec-os-phantom-architect"><img src="https://raw.githubusercontent.com/EnesBinMalik/enes-sec-os-phantom-architect/main/docs/01-kapak.png" width="400" alt="ENES-SEC OS v2.0 — Enes Öztürk elmas imzalı kapak" /></a><br/>
+💎 <b>ENES-SEC OS v2.0</b><br/>
+<sub>Phantom Edition · ağ denetimi · adli bilişim</sub><br/>
+<sub><a href="https://github.com/EnesBinMalik/enes-sec-os-phantom-architect">kaynak</a> · <img src="https://raw.githubusercontent.com/EnesBinMalik/enes-sec-os-phantom-architect/main/docs/rozet-enes-ozturk.png" width="150" alt="Elmas imza rozeti" /></sub>
+</td>
+<td align="center" width="50%">
+<a href="https://github.com/EnesBinMalik/enes-os-sovereign-architecture-v1"><img src="https://raw.githubusercontent.com/EnesBinMalik/enes-os-sovereign-architecture-v1/main/docs/01-kapak.png" width="400" alt="ENES-OS v1.0 — Enes Öztürk elmas imzalı kapak" /></a><br/>
+💎 <b>ENES-OS v1.0</b><br/>
+<sub>Bare-metal x86-64 · NASM · Enes-Shell</sub><br/>
+<sub><a href="https://github.com/EnesBinMalik/enes-os-sovereign-architecture-v1">kaynak</a> · <img src="https://raw.githubusercontent.com/EnesBinMalik/enes-os-sovereign-architecture-v1/main/docs/rozet-enes-ozturk.png" width="150" alt="Elmas imza rozeti" /></sub>
+</td>
+</tr>
+</table>
+
+<sub>Dört farklı elmas motifi · dört ayrı palet · tek imza — © 2026 Enes Öztürk · Tüm hakları saklıdır</sub>
+
+</div>
+
+---
+
 ## 📚 Tamamlanan Ödevler
 
 <div align="center">
