@@ -153,6 +153,7 @@
 
 <div align="center">
 <sub>Özel olarak seçilmiş dört premium proje · her biri farklı elmas logolu rozet ve beş ayrı görselle · Enes Öztürk imzalı hediye / featured</sub>
+<sub>💎 Beşinci premium proje eklendi: Sovereign Dev-Suite v1.0 — 20 modül halkalı elmas rozet, beş ayrı gerçek ekran</sub>
 
 <table>
 <tr>
@@ -183,9 +184,22 @@
 <sub><a href="https://github.com/EnesBinMalik/enes-os-sovereign-architecture-v1">kaynak</a> · <img src="https://raw.githubusercontent.com/EnesBinMalik/enes-os-sovereign-architecture-v1/main/docs/rozet-enes-ozturk.png" width="150" alt="Elmas imza rozeti" /></sub>
 </td>
 </tr>
+<tr>
+<td align="center" width="50%">
+<a href="https://github.com/EnesBinMalik/enes-sovereign-dev-suite-v1"><img src="https://raw.githubusercontent.com/EnesBinMalik/enes-sovereign-dev-suite-v1/main/docs/01-kapak.png" width="400" alt="Sovereign Dev-Suite v1.0 — Enes Öztürk elmas imzalı kapak" /></a><br/>
+💎 <b>SOVEREIGN DEV-SUITE v1.0</b><br/>
+<sub>20 modül · 200 araç · C++23 mimarisi</sub><br/>
+<sub><a href="https://github.com/EnesBinMalik/enes-sovereign-dev-suite-v1">kaynak</a> · <img src="https://raw.githubusercontent.com/EnesBinMalik/enes-sovereign-dev-suite-v1/main/docs/rozet-enes-ozturk.png" width="150" alt="20 modül halkalı elmas imza rozeti" /></sub>
+</td>
+<td align="center" width="50%">
+<img src="https://raw.githubusercontent.com/EnesBinMalik/EnesBinMalik/main/docs/enes-ozturk-gift.svg" width="420" alt="Enes Öztürk teknik imza gift" /><br/>
+<sub>🎁 Yeni elmas hediye — mühendislik, siber güvenlik ve sistem komuta merkezi</sub>
+</td>
+</tr>
 </table>
 
 <sub>Dört farklı elmas motifi · dört ayrı palet · tek imza — © 2026 Enes Öztürk · Tüm hakları saklıdır</sub>
+<sub>Beşinci elmas motifi: 20 modül halkası · pirinç altın + fosforlu yeşil · tek imza — © 2026 Enes Öztürk</sub>
 
 </div>
 
