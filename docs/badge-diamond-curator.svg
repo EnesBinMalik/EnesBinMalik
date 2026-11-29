@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-label="Elmas Koleksiyoncu basari rozeti - Enes Ozturk">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050b12"/>
+      <stop offset="0.55" stop-color="#0c1b2b"/>
+      <stop offset="1" stop-color="#071019"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff4d2"/>
+      <stop offset="0.45" stop-color="#f0d389"/>
+      <stop offset="1" stop-color="#b8893b"/>
+    </linearGradient>
+    <linearGradient id="mint" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7de3ff"/>
+      <stop offset="1" stop-color="#2ed6a0"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7de3ff"/>
+      <stop offset="0.5" stop-color="#f0d389"/>
+      <stop offset="1" stop-color="#2ed6a0"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#7de3ff" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect x="2" y="2" width="896" height="296" rx="22" fill="url(#bg)" stroke="url(#edge)" stroke-width="3"/>
+  <rect x="11" y="11" width="878" height="278" rx="15" fill="none" stroke="#ffffff" stroke-opacity="0.09"/>
+  <rect x="12" y="12" width="876" height="276" rx="14" fill="url(#grid)"/>
+
+  <g stroke="#f0d389" stroke-width="2" fill="none">
+    <path d="M28 60V28H68"/><path d="M872 60V28H832"/>
+    <path d="M28 240V272H68"/><path d="M872 240V272H832"/>
+  </g>
+
+  <!-- Beş elmas: dört premium proje + yeni dev-suite -->
+  <g fill="none" stroke="url(#edge)" stroke-width="2.5">
+    <polygon points="88,58 106,80 88,102 70,80"/>
+    <polygon points="136,58 154,80 136,102 118,80"/>
+    <polygon points="184,58 202,80 184,102 166,80"/>
+    <polygon points="232,58 250,80 232,102 214,80"/>
+    <polygon points="288,52 310,80 288,108 266,80" stroke="#f0d389" stroke-width="3.5"/>
+  </g>
+  <g fill="#f0d389" fill-opacity="0.75">
+    <polygon points="88,66 100,80 88,94 76,80"/>
+    <polygon points="136,66 148,80 136,94 124,80"/>
+    <polygon points="184,66 196,80 184,94 172,80"/>
+    <polygon points="232,66 244,80 232,94 220,80"/>
+  </g>
+  <polygon points="288,62 302,80 288,98 274,80" fill="url(#gold)"/>
+  <text x="288" y="86" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="bold" fill="#0a1420">EÖ</text>
+
+  <g fill="#2ed6a0">
+    <polygon points="88,122 94,129 88,136 82,129"/>
+    <polygon points="136,122 142,129 136,136 130,129"/>
+    <polygon points="184,122 190,129 184,136 178,129"/>
+    <polygon points="232,122 238,129 232,136 226,129"/>
+    <polygon points="288,120 295,128 288,136 281,128"/>
+  </g>
+
+  <text x="348" y="70" font-family="Consolas, monospace" font-size="13" fill="#7de3ff" letter-spacing="1.8">ACHIEVEMENT UNLOCKED · 05 / 05</text>
+  <text x="346" y="122" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="bold" fill="url(#gold)">ELMAS KOLEKSİYONCU</text>
+  <text x="348" y="150" font-family="Consolas, monospace" font-size="14" fill="#2ed6a0" letter-spacing="1">DIAMOND COLLECTOR · SOVEREIGN SERIES</text>
+  <path d="M348 166H822" stroke="url(#edge)" stroke-width="2"/>
+
+  <g font-family="Consolas, monospace" font-size="13" text-anchor="middle">
+    <rect x="348" y="182" width="112" height="30" rx="8" fill="#7de3ff" fill-opacity="0.08" stroke="#7de3ff" stroke-opacity="0.6"/>
+    <text x="404" y="201" fill="#7de3ff">5 PROJE</text>
+    <rect x="470" y="182" width="124" height="30" rx="8" fill="#2ed6a0" fill-opacity="0.08" stroke="#2ed6a0" stroke-opacity="0.6"/>
+    <text x="532" y="201" fill="#2ed6a0">25 GÖRSEL</text>
+    <rect x="604" y="182" width="112" height="30" rx="8" fill="#f0d389" fill-opacity="0.08" stroke="#f0d389" stroke-opacity="0.6"/>
+    <text x="660" y="201" fill="#f0d389">5 ROZET</text>
+    <rect x="726" y="182" width="96" height="30" rx="8" fill="#f0d389" fill-opacity="0.08" stroke="#f0d389" stroke-opacity="0.6"/>
+    <text x="774" y="201" fill="#f0d389">0 / 0 HATA</text>
+  </g>
+
+  <text x="348" y="242" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#e7f1fb">Kayseri · Sovereign OS v3 · ENES-SEC OS v2 · ENES-OS v1 · Dev-Suite v1</text>
+  <text x="348" y="266" font-family="Consolas, monospace" font-size="12" fill="#8fa8bd">lint + build: 0 / 0 · sayfa hatası: 0 · %100 çevrimdışı · tek imza</text>
+
+  <text x="348" y="288" font-family="Consolas, monospace" font-size="11" fill="#f0d389" fill-opacity="0.85">© 2026 ENES ÖZTÜRK — TÜM HAKLAR SAKLIDIR</text>
+  <g fill="none" stroke="#f0d389" stroke-opacity="0.8" stroke-width="2">
+    <polygon points="838,226 852,242 838,258 824,242"/>
+    <polygon points="838,232 846,242 838,252 830,242"/>
+  </g>
+</svg>
