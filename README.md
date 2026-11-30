@@ -154,6 +154,7 @@
 <div align="center">
 <sub>Özel olarak seçilmiş dört premium proje · her biri farklı elmas logolu rozet ve beş ayrı görselle · Enes Öztürk imzalı hediye / featured</sub>
 <sub>💎 Beşinci premium proje eklendi: Sovereign Dev-Suite v1.0 — 20 modül halkalı elmas rozet, beş ayrı gerçek ekran</sub>
+<sub>💎 Altıncı premium proje eklendi: TITAN-BREAKER: SOVEREIGN HUNTER — 5 bölge, 180 m titan, yedi gerçek kare</sub>
 
 <table>
 <tr>
@@ -196,10 +197,23 @@
 <sub>🎁 Yeni elmas hediye — mühendislik, siber güvenlik ve sistem komuta merkezi</sub>
 </td>
 </tr>
+<tr>
+<td align="center" width="50%">
+<a href="https://github.com/EnesBinMalik/titan-breaker-sovereign-hunter"><img src="https://raw.githubusercontent.com/EnesBinMalik/titan-breaker-sovereign-hunter/main/docs/01-kapak.png" width="400" alt="TITAN-BREAKER: SOVEREIGN HUNTER — Enes Öztürk elmas imzalı kapak" /></a><br/>
+💎 <b>TITAN-BREAKER: SOVEREIGN HUNTER</b><br/>
+<sub>5 bölge · 180 m titan · yedi gerçek kare</sub><br/>
+<sub><a href="https://github.com/EnesBinMalik/titan-breaker-sovereign-hunter">kaynak</a> · <img src="https://raw.githubusercontent.com/EnesBinMalik/titan-breaker-sovereign-hunter/main/docs/rozet-enes-ozturk.png" width="150" alt="Yedi kare yörüngeli elmas tamamlama mührü" /></sub>
+</td>
+<td align="center" width="50%">
+<img src="https://raw.githubusercontent.com/EnesBinMalik/titan-breaker-sovereign-hunter/main/docs/rozet-enes-ozturk.png" width="420" alt="Enes Öztürk — yedi kare yörüngeli elmas tamamlama mührü" /><br/>
+<sub>🎁 Altıncı elmas hediye — titan avı, zırh parçalama, sıfır HUD</sub>
+</td>
+</tr>
 </table>
 
 <sub>Dört farklı elmas motifi · dört ayrı palet · tek imza — © 2026 Enes Öztürk · Tüm hakları saklıdır</sub>
 <sub>Beşinci elmas motifi: 20 modül halkası · pirinç altın + fosforlu yeşil · tek imza — © 2026 Enes Öztürk</sub>
+<sub>Altıncı elmas motifi: yedi kare yörüngesi · kırık elmas mühür · pirinç altın + kırmızı · tek imza — © 2026 Enes Öztürk</sub>
 
 </div>
 
@@ -289,6 +303,7 @@ Bunlar sözle değil, depoyla kazanıldı: 2026 Nisan'da ilk satır kodla başla
 | 🌍 | **Topluluk** — 47 takipçi, 50 takip | 2026 |
 | 💎 | **Elmas mimar** — 4 premium proje, 20 özgün görsel, 4 elmas rozet; lint + build 0 / 0 | Kas 2026 |
 | 💎 | **Elmas koleksiyoncu** — 5 premium proje, 25 özgün görsel, 5 elmas rozet; lint + build 0 / 0 | Kas 2026 |
+| 💎 | **Elmas avcı** — 6 premium proje, 32 özgün görsel, 6 elmas rozet; lint + build 0 / 0 | Kas 2026 |
 
 </td>
 </tr>
@@ -313,6 +328,14 @@ Bunlar sözle değil, depoyla kazanıldı: 2026 Nisan'da ilk satır kodla başla
 <img src="docs/badge-diamond-curator.svg" alt="Elmas Koleksiyoncu — Enes Öztürk kazanılmış başarı rozeti" width="660" />
 
 <sub>💎 Yeni kazanılan rozet — beş premium proje, 25 özgün görsel, 5 ayrı elmas imza; her biri lint + build doğrulamasından geçti</sub>
+
+</div>
+
+<div align="center">
+
+<img src="docs/badge-sovereign-hunter.svg" alt="Titan Avcısı — Enes Öztürk kazanılmış başarı rozeti" width="720" />
+
+<sub>💎 Yeni kazanılan rozet — altı premium proje, 32 özgün görsel, yedi gerçek oyun karesi; her biri lint + build doğrulamasından geçti</sub>
 
 </div>
 
