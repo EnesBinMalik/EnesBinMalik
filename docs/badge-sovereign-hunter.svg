@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-label="Titan Avcisi basari rozeti - Enes Ozturk">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05070c"/>
+      <stop offset="0.52" stop-color="#1b1016"/>
+      <stop offset="1" stop-color="#090b10"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff6dc"/>
+      <stop offset="0.45" stop-color="#e6b653"/>
+      <stop offset="1" stop-color="#9d6d24"/>
+    </linearGradient>
+    <linearGradient id="crimson" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f4485e"/>
+      <stop offset="1" stop-color="#8e1f35"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4485e"/>
+      <stop offset="0.5" stop-color="#e6b653"/>
+      <stop offset="1" stop-color="#fff6dc"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop offset="0" stop-color="#e6b653" stop-opacity="0.42"/>
+      <stop offset="0.55" stop-color="#f4485e" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#f4485e" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#e6b653" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+
+  <rect x="2" y="2" width="996" height="336" rx="22" fill="url(#bg)" stroke="url(#edge)" stroke-width="3"/>
+  <rect x="11" y="11" width="978" height="318" rx="15" fill="none" stroke="#ffffff" stroke-opacity="0.10"/>
+  <rect x="12" y="12" width="976" height="316" rx="14" fill="url(#grid)"/>
+
+  <circle cx="164" cy="164" r="146" fill="url(#halo)" filter="url(#soft)"/>
+
+  <g stroke="#e6b653" stroke-width="2" fill="none" stroke-opacity="0.85">
+    <path d="M30 66V30H74"/><path d="M970 66V30H926"/>
+    <path d="M30 274V310H74"/><path d="M970 274V310H926"/>
+  </g>
+  <g fill="#f4485e">
+    <polygon points="44,44 50,50 44,56 38,50"/>
+    <polygon points="956,44 962,50 956,56 950,50"/>
+    <polygon points="44,284 50,290 44,296 38,290"/>
+    <polygon points="956,284 962,290 956,296 950,290"/>
+  </g>
+
+  <g stroke="#e6b653" stroke-opacity="0.28" stroke-width="1">
+    <path d="M164 28V60"/><path d="M164 268V300"/>
+    <path d="M28 164H60"/><path d="M268 164H300"/>
+    <path d="M69 69L92 92"/><path d="M259 69L236 92"/>
+    <path d="M69 259L92 236"/><path d="M259 259L236 236"/>
+  </g>
+
+  <g stroke="#e6b653" stroke-opacity="0.45" stroke-width="1.5" fill="none">
+    <polygon points="164,50 182,74 164,98 146,74"/>
+    <polygon points="164,230 182,254 164,278 146,254"/>
+    <polygon points="86,164 104,182 122,164 104,146"/>
+    <polygon points="206,164 224,182 242,164 224,146"/>
+  </g>
+
+  <g stroke="url(#edge)" stroke-width="2.5" fill="none">
+    <polygon points="164,60 190,92 164,124 138,92"/>
+    <polygon points="164,204 190,236 164,268 138,236"/>
+    <polygon points="74,150 106,164 74,178 42,164"/>
+    <polygon points="282,150 286,164 282,178 278,164"/>
+  </g>
+
+  <g fill="none" stroke="#f4485e" stroke-width="2" stroke-opacity="0.8">
+    <circle cx="164" cy="164" r="112" stroke-dasharray="4 10"/>
+    <circle cx="164" cy="164" r="94" stroke-dasharray="2 14"/>
+  </g>
+  <g fill="#e6b653">
+    <polygon points="164,42 171,51 164,60 157,51"/>
+    <polygon points="286,164 295,171 304,164 295,157"/>
+    <polygon points="164,268 171,277 164,286 157,277"/>
+    <polygon points="42,164 51,157 60,164 51,171"/>
+    <polygon points="77,77 84,86 77,95 70,86"/>
+    <polygon points="251,77 258,86 251,95 244,86"/>
+    <polygon points="77,233 84,242 77,251 70,242"/>
+    <polygon points="251,233 258,242 251,251 244,242"/>
+  </g>
+
+  <g stroke="url(#edge)" stroke-width="3" fill="none">
+    <polygon points="164,80 214,164 164,248 114,164"/>
+    <polygon points="164,96 202,164 164,232 126,164" stroke="#f4485e" stroke-width="2"/>
+  </g>
+  <g fill="none" stroke="#fff6dc" stroke-opacity="0.35" stroke-width="1">
+    <path d="M114 164H214"/><path d="M164 80V248"/>
+  </g>
+  <polygon points="164,108 196,164 164,220 132,164" fill="url(#gold)"/>
+  <polygon points="164,122 186,164 164,206 142,164" fill="#090b10" fill-opacity="0.9"/>
+  <text x="164" y="175" text-anchor="middle" font-family="Georgia, serif" font-size="34" font-weight="bold" fill="url(#gold)">EÖ</text>
+
+  <g fill="#e6b653" fill-opacity="0.9">
+    <polygon points="126,300 131,306 126,312 121,306"/>
+    <polygon points="145,300 150,306 145,312 140,306"/>
+    <polygon points="164,300 169,306 164,312 159,306"/>
+    <polygon points="183,300 188,306 183,312 178,306"/>
+    <polygon points="202,300 207,306 202,312 197,306"/>
+  </g>
+
+  <text x="340" y="70" font-family="Consolas, monospace" font-size="13" fill="#f4485e" letter-spacing="1.8">ACHIEVEMENT UNLOCKED · 06 / 06</text>
+  <text x="338" y="128" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="bold" fill="url(#gold)">TİTAN AVCISI</text>
+  <text x="340" y="156" font-family="Consolas, monospace" font-size="14" fill="#e6b653" letter-spacing="1.2">SOVEREIGN HUNTER · SIXTH DIAMOND</text>
+  <path d="M340 174H948" stroke="url(#edge)" stroke-width="2"/>
+
+  <g font-family="Consolas, monospace" font-size="13" text-anchor="middle">
+    <rect x="340" y="190" width="106" height="32" rx="8" fill="#f4485e" fill-opacity="0.10" stroke="#f4485e" stroke-opacity="0.65"/>
+    <text x="393" y="210" fill="#f4485e">6 PROJE</text>
+    <rect x="454" y="190" width="124" height="32" rx="8" fill="#e6b653" fill-opacity="0.10" stroke="#e6b653" stroke-opacity="0.65"/>
+    <text x="516" y="210" fill="#e6b653">32 GÖRSEL</text>
+    <rect x="586" y="190" width="106" height="32" rx="8" fill="#e6b653" fill-opacity="0.10" stroke="#e6b653" stroke-opacity="0.65"/>
+    <text x="639" y="210" fill="#e6b653">6 ROZET</text>
+    <rect x="700" y="190" width="118" height="32" rx="8" fill="#fff6dc" fill-opacity="0.08" stroke="#fff6dc" stroke-opacity="0.45"/>
+    <text x="759" y="210" fill="#fff6dc">0 / 0 HATA</text>
+  </g>
+
+  <text x="340" y="256" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#e7f1fb">Kayseri · OS v3 · ENES-SEC · ENES-OS · Dev-Suite · Titan-Breaker</text>
+  <text x="340" y="282" font-family="Consolas, monospace" font-size="12" fill="#9db0c4">lint + build: 0 / 0 · sayfa hatası: 0 · yedi gerçek oyun karesi · tek imza</text>
+  <text x="340" y="310" font-family="Consolas, monospace" font-size="11" fill="#e6b653" fill-opacity="0.9">© 2026 ENES ÖZTÜRK — TÜM HAKLAR SAKLIDIR</text>
+
+  <g fill="none" stroke="url(#edge)" stroke-width="2">
+    <polygon points="926,254 946,282 926,310 906,282"/>
+    <polygon points="926,264 936,282 926,300 916,282"/>
+  </g>
+  <text x="926" y="288" text-anchor="middle" font-family="Consolas, monospace" font-size="17" font-weight="bold" fill="#fff6dc">7</text>
+</svg>
