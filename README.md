@@ -21,7 +21,7 @@
 
 <img src="docs/enes-ozturk-gift.svg" alt="Enes Öztürk — Sovereign System Architect teknik imza gift" width="100%" />
 
-<sub>💎 Son model teknik imza · elmas mühür · x86-64 / C++23 / Rust / Vulkan / PREEMPT_RT · lint + build 0 / 0</sub>
+<sub>Son model teknik imza · x86-64 / C++23 / Rust / Vulkan / PREEMPT_RT · lint + build 0 / 0</sub>
 
 
 
@@ -40,7 +40,7 @@
 ## 🚀 Projeler
 
 <div align="center">
-<sub>Yedi göz bebeği proje, beş öne çıkan — her biri imzalı kapak ve rozetle</sub>
+<sub>Yedi göz bebeği proje, beş öne çıkan — her biri imzalı kapak ve görselle</sub>
 
 ### 🔥 Göz Bebeği Projeler
 
@@ -97,8 +97,8 @@
 <sub><a href="https://github.com/EnesBinMalik/overclocked-kernel-slayer">kaynak</a></sub>
 </td>
 <td align="center" width="50%">
-<img src="docs/goz-bebegi-rozetleri.svg" width="420" alt="Göz bebeği rozetleri" /><br/>
-<sub>Yedi rozet · yedi palet · tek imza</sub>
+<img src="docs/goz-bebegi-rozetleri.svg" width="420" alt="Göz bebeği görselleri" /><br/>
+<sub>Yedi görsel · yedi palet · tek imza</sub>
 </td>
 </tr>
 </table>
@@ -149,104 +149,106 @@
 ---
 
 
-## 💎 Elmas Premium Seri
+## Premium Seri
 
 <div align="center">
-<sub>Özel olarak seçilmiş dört premium proje · her biri farklı elmas logolu rozet ve beş ayrı görselle · Enes Öztürk imzalı hediye / featured</sub>
-<sub>💎 Beşinci premium proje eklendi: Sovereign Dev-Suite v1.0 — 20 modül halkalı elmas rozet, beş ayrı gerçek ekran</sub>
-<sub>💎 Altıncı premium proje eklendi: TITAN-BREAKER: SOVEREIGN HUNTER — 5 bölge, 180 m titan, yedi gerçek kare</sub>
-<sub>💎 Yedinci premium proje eklendi: KAYSERİ TEKNİK SERVİS VERİTABANI — 3NF · 5 tablo · 41 alan · SQL laboratuvarı</sub>
-<sub>💎 Sekizinci premium proje eklendi: KOBİ ÖN MUHASEBE DEFTERİ — 5 sayfa · cari · fatura · nakit akışı</sub>
-<sub>💎 Dokuzuncu premium proje eklendi: ÇOK BOYUTLU SATIŞ ANALİZİ — 180 işlem · 4 pivot · Pareto · simülatör</sub>
-<sub>💎 Onuncu premium proje eklendi: ATÖLYE BÜTÇE SİSTEMİ — 14 malzeme · 20 hareket · 15 bütçe satırı</sub>
+<sub>Özel olarak seçilmiş premium projeler · beş ayrı gerçek görsel · Enes Öztürk imzalı hediye / featured</sub>
+<sub>Beşinci premium proje eklendi: Sovereign Dev-Suite v1.0 — 20 modül, beş ayrı gerçek ekran</sub>
+<sub>Altıncı premium proje eklendi: TITAN-BREAKER: SOVEREIGN HUNTER — 5 bölge, 180 m titan, yedi gerçek kare</sub>
+<sub>Yedinci premium proje eklendi: KAYSERİ TEKNİK SERVİS VERİTABANI — 3NF · 5 tablo · 41 alan · SQL laboratuvarı</sub>
+<sub>Sekizinci premium proje eklendi: KOBİ ÖN MUHASEBE DEFTERİ — 5 sayfa · cari · fatura · nakit akışı</sub>
+<sub>Dokuzuncu premium proje eklendi: ÇOK BOYUTLU SATIŞ ANALİZİ — 180 işlem · 4 pivot · Pareto · simülatör</sub>
+<sub>Onuncu premium proje eklendi: ATÖLYE BÜTÇE SİSTEMİ — 14 malzeme · 20 hareket · 15 bütçe satırı</sub>
+
+<img src="docs/hediye-premium-2026.png" alt="Enes Öztürk premium seri 2026" width="100%" />
 
 <table>
 <tr>
 <td align="center" width="50%">
-<a href="https://github.com/EnesBinMalik/kayseri-sovereign-enes-ozturk"><img src="https://raw.githubusercontent.com/EnesBinMalik/kayseri-sovereign-enes-ozturk/main/docs/01-kapak.png" width="400" alt="KAYSERİ SOVEREIGN v1.0 — Enes Öztürk elmas imzalı kapak" /></a><br/>
-💎 <b>KAYSERİ SOVEREIGN v1.0</b><br/>
+<a href="https://github.com/EnesBinMalik/kayseri-sovereign-enes-ozturk"><img src="https://raw.githubusercontent.com/EnesBinMalik/kayseri-sovereign-enes-ozturk/main/docs/01-kapak.png" width="400" alt="KAYSERİ SOVEREIGN v1.0 — Enes Öztürk imzalı kapak" /></a><br/>
+<b>KAYSERİ SOVEREIGN v1.0</b><br/>
 <sub>Erciyes'ten Kültepe'ye · 20 modül · 200 özellik</sub><br/>
-<sub><a href="https://github.com/EnesBinMalik/kayseri-sovereign-enes-ozturk">kaynak</a> · <img src="https://raw.githubusercontent.com/EnesBinMalik/kayseri-sovereign-enes-ozturk/main/docs/rozet-enes-ozturk.png" width="150" alt="Elmas imza rozeti" /></sub>
+<sub><a href="https://github.com/EnesBinMalik/kayseri-sovereign-enes-ozturk">kaynak</a> · <img src="https://raw.githubusercontent.com/EnesBinMalik/kayseri-sovereign-enes-ozturk/main/docs/rozet-enes-ozturk.png" width="150" alt="Enes Öztürk mührü" /></sub>
 </td>
 <td align="center" width="50%">
-<a href="https://github.com/EnesBinMalik/enes-sovereign-os-v3-workstation"><img src="https://raw.githubusercontent.com/EnesBinMalik/enes-sovereign-os-v3-workstation/main/docs/01-kapak.png" width="400" alt="SOVEREIGN OS v3.0 — Enes Öztürk elmas imzalı kapak" /></a><br/>
-💎 <b>SOVEREIGN OS v3.0</b><br/>
+<a href="https://github.com/EnesBinMalik/enes-sovereign-os-v3-workstation"><img src="https://raw.githubusercontent.com/EnesBinMalik/enes-sovereign-os-v3-workstation/main/docs/01-kapak.png" width="400" alt="SOVEREIGN OS v3.0 — Enes Öztürk imzalı kapak" /></a><br/>
+<b>SOVEREIGN OS v3.0</b><br/>
 <sub>RT çekirdek · EnesFS · Vulkan 3D çalışma istasyonu</sub><br/>
-<sub><a href="https://github.com/EnesBinMalik/enes-sovereign-os-v3-workstation">kaynak</a> · <img src="https://raw.githubusercontent.com/EnesBinMalik/enes-sovereign-os-v3-workstation/main/docs/rozet-enes-ozturk.png" width="150" alt="Elmas imza rozeti" /></sub>
+<sub><a href="https://github.com/EnesBinMalik/enes-sovereign-os-v3-workstation">kaynak</a> · <img src="https://raw.githubusercontent.com/EnesBinMalik/enes-sovereign-os-v3-workstation/main/docs/rozet-enes-ozturk.png" width="150" alt="Enes Öztürk mührü" /></sub>
 </td>
 </tr>
 <tr>
 <td align="center" width="50%">
-<a href="https://github.com/EnesBinMalik/enes-sec-os-phantom-architect"><img src="https://raw.githubusercontent.com/EnesBinMalik/enes-sec-os-phantom-architect/main/docs/01-kapak.png" width="400" alt="ENES-SEC OS v2.0 — Enes Öztürk elmas imzalı kapak" /></a><br/>
-💎 <b>ENES-SEC OS v2.0</b><br/>
+<a href="https://github.com/EnesBinMalik/enes-sec-os-phantom-architect"><img src="https://raw.githubusercontent.com/EnesBinMalik/enes-sec-os-phantom-architect/main/docs/01-kapak.png" width="400" alt="ENES-SEC OS v2.0 — Enes Öztürk imzalı kapak" /></a><br/>
+<b>ENES-SEC OS v2.0</b><br/>
 <sub>Phantom Edition · ağ denetimi · adli bilişim</sub><br/>
-<sub><a href="https://github.com/EnesBinMalik/enes-sec-os-phantom-architect">kaynak</a> · <img src="https://raw.githubusercontent.com/EnesBinMalik/enes-sec-os-phantom-architect/main/docs/rozet-enes-ozturk.png" width="150" alt="Elmas imza rozeti" /></sub>
+<sub><a href="https://github.com/EnesBinMalik/enes-sec-os-phantom-architect">kaynak</a> · <img src="https://raw.githubusercontent.com/EnesBinMalik/enes-sec-os-phantom-architect/main/docs/rozet-enes-ozturk.png" width="150" alt="Enes Öztürk mührü" /></sub>
 </td>
 <td align="center" width="50%">
-<a href="https://github.com/EnesBinMalik/enes-os-sovereign-architecture-v1"><img src="https://raw.githubusercontent.com/EnesBinMalik/enes-os-sovereign-architecture-v1/main/docs/01-kapak.png" width="400" alt="ENES-OS v1.0 — Enes Öztürk elmas imzalı kapak" /></a><br/>
-💎 <b>ENES-OS v1.0</b><br/>
+<a href="https://github.com/EnesBinMalik/enes-os-sovereign-architecture-v1"><img src="https://raw.githubusercontent.com/EnesBinMalik/enes-os-sovereign-architecture-v1/main/docs/01-kapak.png" width="400" alt="ENES-OS v1.0 — Enes Öztürk imzalı kapak" /></a><br/>
+<b>ENES-OS v1.0</b><br/>
 <sub>Bare-metal x86-64 · NASM · Enes-Shell</sub><br/>
-<sub><a href="https://github.com/EnesBinMalik/enes-os-sovereign-architecture-v1">kaynak</a> · <img src="https://raw.githubusercontent.com/EnesBinMalik/enes-os-sovereign-architecture-v1/main/docs/rozet-enes-ozturk.png" width="150" alt="Elmas imza rozeti" /></sub>
+<sub><a href="https://github.com/EnesBinMalik/enes-os-sovereign-architecture-v1">kaynak</a> · <img src="https://raw.githubusercontent.com/EnesBinMalik/enes-os-sovereign-architecture-v1/main/docs/rozet-enes-ozturk.png" width="150" alt="Enes Öztürk mührü" /></sub>
 </td>
 </tr>
 <tr>
 <td align="center" width="50%">
-<a href="https://github.com/EnesBinMalik/enes-sovereign-dev-suite-v1"><img src="https://raw.githubusercontent.com/EnesBinMalik/enes-sovereign-dev-suite-v1/main/docs/01-kapak.png" width="400" alt="Sovereign Dev-Suite v1.0 — Enes Öztürk elmas imzalı kapak" /></a><br/>
-💎 <b>SOVEREIGN DEV-SUITE v1.0</b><br/>
+<a href="https://github.com/EnesBinMalik/enes-sovereign-dev-suite-v1"><img src="https://raw.githubusercontent.com/EnesBinMalik/enes-sovereign-dev-suite-v1/main/docs/01-kapak.png" width="400" alt="Sovereign Dev-Suite v1.0 — Enes Öztürk imzalı kapak" /></a><br/>
+<b>SOVEREIGN DEV-SUITE v1.0</b><br/>
 <sub>20 modül · 200 araç · C++23 mimarisi</sub><br/>
-<sub><a href="https://github.com/EnesBinMalik/enes-sovereign-dev-suite-v1">kaynak</a> · <img src="https://raw.githubusercontent.com/EnesBinMalik/enes-sovereign-dev-suite-v1/main/docs/rozet-enes-ozturk.png" width="150" alt="20 modül halkalı elmas imza rozeti" /></sub>
+<sub><a href="https://github.com/EnesBinMalik/enes-sovereign-dev-suite-v1">kaynak</a> · <img src="https://raw.githubusercontent.com/EnesBinMalik/enes-sovereign-dev-suite-v1/main/docs/rozet-enes-ozturk.png" width="150" alt="20 modül halkalı mühür" /></sub>
 </td>
 <td align="center" width="50%">
 <img src="https://raw.githubusercontent.com/EnesBinMalik/EnesBinMalik/main/docs/enes-ozturk-gift.svg" width="420" alt="Enes Öztürk teknik imza gift" /><br/>
-<sub>🎁 Yeni elmas hediye — mühendislik, siber güvenlik ve sistem komuta merkezi</sub>
+<sub>🎁 Yeni hediye — mühendislik, siber güvenlik ve sistem komuta merkezi</sub>
 </td>
 </tr>
 <tr>
 <td align="center" width="50%">
-<a href="https://github.com/EnesBinMalik/titan-breaker-sovereign-hunter"><img src="https://raw.githubusercontent.com/EnesBinMalik/titan-breaker-sovereign-hunter/main/docs/01-kapak.png" width="400" alt="TITAN-BREAKER: SOVEREIGN HUNTER — Enes Öztürk elmas imzalı kapak" /></a><br/>
-💎 <b>TITAN-BREAKER: SOVEREIGN HUNTER</b><br/>
+<a href="https://github.com/EnesBinMalik/titan-breaker-sovereign-hunter"><img src="https://raw.githubusercontent.com/EnesBinMalik/titan-breaker-sovereign-hunter/main/docs/01-kapak.png" width="400" alt="TITAN-BREAKER: SOVEREIGN HUNTER — Enes Öztürk imzalı kapak" /></a><br/>
+<b>TITAN-BREAKER: SOVEREIGN HUNTER</b><br/>
 <sub>5 bölge · 180 m titan · yedi gerçek kare</sub><br/>
-<sub><a href="https://github.com/EnesBinMalik/titan-breaker-sovereign-hunter">kaynak</a> · <img src="https://raw.githubusercontent.com/EnesBinMalik/titan-breaker-sovereign-hunter/main/docs/rozet-enes-ozturk.png" width="150" alt="Yedi kare yörüngeli elmas tamamlama mührü" /></sub>
+<sub><a href="https://github.com/EnesBinMalik/titan-breaker-sovereign-hunter">kaynak</a> · <img src="https://raw.githubusercontent.com/EnesBinMalik/titan-breaker-sovereign-hunter/main/docs/rozet-enes-ozturk.png" width="150" alt="Yedi kare yörüngeli mühür" /></sub>
 </td>
 <td align="center" width="50%">
-<img src="https://raw.githubusercontent.com/EnesBinMalik/titan-breaker-sovereign-hunter/main/docs/rozet-enes-ozturk.png" width="420" alt="Enes Öztürk — yedi kare yörüngeli elmas tamamlama mührü" /><br/>
-<sub>🎁 Altıncı elmas hediye — titan avı, zırh parçalama, sıfır HUD</sub>
+<img src="https://raw.githubusercontent.com/EnesBinMalik/titan-breaker-sovereign-hunter/main/docs/rozet-enes-ozturk.png" width="420" alt="Enes Öztürk mührü" /><br/>
+<sub>🎁 Altıncı hediye — titan avı, zırh parçalama, sıfır HUD</sub>
 </td>
 </tr>
 <tr>
 <td align="center" width="50%">
-<a href="https://github.com/EnesBinMalik/kayseri-teknik-servis-veritabani"><img src="https://raw.githubusercontent.com/EnesBinMalik/kayseri-teknik-servis-veritabani/main/docs/01-kapak.png" width="400" alt="KAYSERİ TEKNİK SERVİS VERİTABANI — Enes Öztürk elmas imzalı kapak" /></a><br/>
-💎 <b>KAYSERİ TEKNİK SERVİS VERİTABANI</b><br/>
+<a href="https://github.com/EnesBinMalik/kayseri-teknik-servis-veritabani"><img src="https://raw.githubusercontent.com/EnesBinMalik/kayseri-teknik-servis-veritabani/main/docs/01-kapak.png" width="400" alt="KAYSERİ TEKNİK SERVİS VERİTABANI — Enes Öztürk imzalı kapak" /></a><br/>
+<b>KAYSERİ TEKNİK SERVİS VERİTABANI</b><br/>
 <sub>3NF · 5 tablo · 41 alan · SQL laboratuvarı</sub><br/>
-<sub><a href="https://github.com/EnesBinMalik/kayseri-teknik-servis-veritabani">kaynak</a> · <img src="https://raw.githubusercontent.com/EnesBinMalik/kayseri-teknik-servis-veritabani/main/docs/rozet-enes-ozturk.png" width="150" alt="Beş kare yörüngeli elmas tamamlama mührü" /></sub>
+<sub><a href="https://github.com/EnesBinMalik/kayseri-teknik-servis-veritabani">kaynak</a> · <img src="https://raw.githubusercontent.com/EnesBinMalik/kayseri-teknik-servis-veritabani/main/docs/rozet-enes-ozturk.png" width="150" alt="Enes Öztürk mührü" /></sub>
 </td>
 <td align="center" width="50%">
-<a href="https://github.com/EnesBinMalik/kobi-muhasebe-cari-nakit-akisi-modeli"><img src="https://raw.githubusercontent.com/EnesBinMalik/kobi-muhasebe-cari-nakit-akisi-modeli/main/docs/01-kapak.png" width="400" alt="KOBİ ÖN MUHASEBE DEFTERİ — Enes Öztürk elmas imzalı kapak" /></a><br/>
-💎 <b>KOBİ ÖN MUHASEBE DEFTERİ</b><br/>
+<a href="https://github.com/EnesBinMalik/kobi-muhasebe-cari-nakit-akisi-modeli"><img src="https://raw.githubusercontent.com/EnesBinMalik/kobi-muhasebe-cari-nakit-akisi-modeli/main/docs/01-kapak.png" width="400" alt="KOBİ ÖN MUHASEBE DEFTERİ — Enes Öztürk imzalı kapak" /></a><br/>
+<b>KOBİ ÖN MUHASEBE DEFTERİ</b><br/>
 <sub>5 sayfa · cari · fatura · nakit akışı</sub><br/>
-<sub><a href="https://github.com/EnesBinMalik/kobi-muhasebe-cari-nakit-akisi-modeli">kaynak</a> · <img src="https://raw.githubusercontent.com/EnesBinMalik/kobi-muhasebe-cari-nakit-akisi-modeli/main/docs/rozet-enes-ozturk.png" width="150" alt="Beş kare yörüngeli elmas tamamlama mührü" /></sub>
+<sub><a href="https://github.com/EnesBinMalik/kobi-muhasebe-cari-nakit-akisi-modeli">kaynak</a> · <img src="https://raw.githubusercontent.com/EnesBinMalik/kobi-muhasebe-cari-nakit-akisi-modeli/main/docs/rozet-enes-ozturk.png" width="150" alt="Enes Öztürk mührü" /></sub>
 </td>
 </tr>
 <tr>
 <td align="center" width="50%">
-<a href="https://github.com/EnesBinMalik/cok-boyutlu-satis-operasyon-analiz-paneli"><img src="https://raw.githubusercontent.com/EnesBinMalik/cok-boyutlu-satis-operasyon-analiz-paneli/main/docs/01-kapak.png" width="400" alt="ÇOK BOYUTLU SATIŞ ANALİZİ — Enes Öztürk elmas imzalı kapak" /></a><br/>
-💎 <b>ÇOK BOYUTLU SATIŞ ANALİZİ</b><br/>
+<a href="https://github.com/EnesBinMalik/cok-boyutlu-satis-operasyon-analiz-paneli"><img src="https://raw.githubusercontent.com/EnesBinMalik/cok-boyutlu-satis-operasyon-analiz-paneli/main/docs/01-kapak.png" width="400" alt="ÇOK BOYUTLU SATIŞ ANALİZİ — Enes Öztürk imzalı kapak" /></a><br/>
+<b>ÇOK BOYUTLU SATIŞ ANALİZİ</b><br/>
 <sub>180 işlem · 4 pivot · Pareto · simülatör</sub><br/>
-<sub><a href="https://github.com/EnesBinMalik/cok-boyutlu-satis-operasyon-analiz-paneli">kaynak</a> · <img src="https://raw.githubusercontent.com/EnesBinMalik/cok-boyutlu-satis-operasyon-analiz-paneli/main/docs/rozet-enes-ozturk.png" width="150" alt="Beş kare yörüngeli elmas tamamlama mührü" /></sub>
+<sub><a href="https://github.com/EnesBinMalik/cok-boyutlu-satis-operasyon-analiz-paneli">kaynak</a> · <img src="https://raw.githubusercontent.com/EnesBinMalik/cok-boyutlu-satis-operasyon-analiz-paneli/main/docs/rozet-enes-ozturk.png" width="150" alt="Enes Öztürk mührü" /></sub>
 </td>
 <td align="center" width="50%">
-<a href="https://github.com/EnesBinMalik/atolye-butce-malzeme-takip-sistemi"><img src="https://raw.githubusercontent.com/EnesBinMalik/atolye-butce-malzeme-takip-sistemi/main/docs/01-kapak.png" width="400" alt="ATÖLYE BÜTÇE SİSTEMİ — Enes Öztürk elmas imzalı kapak" /></a><br/>
-💎 <b>ATÖLYE BÜTÇE SİSTEMİ</b><br/>
+<a href="https://github.com/EnesBinMalik/atolye-butce-malzeme-takip-sistemi"><img src="https://raw.githubusercontent.com/EnesBinMalik/atolye-butce-malzeme-takip-sistemi/main/docs/01-kapak.png" width="400" alt="ATÖLYE BÜTÇE SİSTEMİ — Enes Öztürk imzalı kapak" /></a><br/>
+<b>ATÖLYE BÜTÇE SİSTEMİ</b><br/>
 <sub>14 malzeme · 20 hareket · 15 bütçe satırı</sub><br/>
-<sub><a href="https://github.com/EnesBinMalik/atolye-butce-malzeme-takip-sistemi">kaynak</a> · <img src="https://raw.githubusercontent.com/EnesBinMalik/atolye-butce-malzeme-takip-sistemi/main/docs/rozet-enes-ozturk.png" width="150" alt="Beş kare yörüngeli elmas tamamlama mührü" /></sub>
+<sub><a href="https://github.com/EnesBinMalik/atolye-butce-malzeme-takip-sistemi">kaynak</a> · <img src="https://raw.githubusercontent.com/EnesBinMalik/atolye-butce-malzeme-takip-sistemi/main/docs/rozet-enes-ozturk.png" width="150" alt="Enes Öztürk mührü" /></sub>
 </td>
 </tr>
 </table>
 
-<sub>Dört farklı elmas motifi · dört ayrı palet · tek imza — © 2026 Enes Öztürk · Tüm hakları saklıdır</sub>
-<sub>Yeni dört elmas motifi · atlas / defter / pivot / hesaplama · beş kare yörüngeli mühür · tek imza — © 2026 Enes Öztürk · Tüm hakları saklıdır</sub>
-<sub>Beşinci elmas motifi: 20 modül halkası · pirinç altın + fosforlu yeşil · tek imza — © 2026 Enes Öztürk</sub>
-<sub>Altıncı elmas motifi: yedi kare yörüngesi · kırık elmas mühür · pirinç altın + kırmızı · tek imza — © 2026 Enes Öztürk</sub>
+<sub>Dört farklı palet · tek imza — © 2026 Enes Öztürk · Tüm hakları saklıdır</sub>
+<sub>Yeni dört palet · atlas / defter / pivot / hesaplama · beş kare yörüngeli mühür · tek imza — © 2026 Enes Öztürk · Tüm hakları saklıdır</sub>
+<sub>Beşinci palet: 20 modül halkası · pirinç altın + fosforlu yeşil · tek imza — © 2026 Enes Öztürk</sub>
+<sub>Altıncı palet: yedi kare yörüngesi · pirinç altın + kırmızı · tek imza — © 2026 Enes Öztürk</sub>
 
 </div>
 
@@ -255,7 +257,7 @@
 ## 📚 Tamamlanan Ödevler
 
 <div align="center">
-<sub>87 ödev · her biri imzalı kapak, rozet ve README ile · Frontend 101'den Java'ya, UML'den C#'a</sub>
+<sub>87 ödev · her biri imzalı kapak, görsel ve README ile · Frontend 101'den Java'ya, UML'den C#'a</sub>
 
 
 **Frontend** · 30 ödev
@@ -301,11 +303,11 @@
 
 ---
 
-## 🏅 Rozet Vitrini
+## 🏅 Görsel Vitrini
 
 <div align="center">
 
-<img src="docs/rozet-vitrini.svg" alt="Enes Öztürk — GitHub rozet vitrini" width="100%" />
+<img src="docs/rozet-vitrini.svg" alt="Enes Öztürk — GitHub görsel vitrini" width="100%" />
 
 <sub>Quickdraw · Pull Shark · Pair Extraordinaire · Galaxy Brain · YOLO — hepsi gerçek katkılarla kazanıldı</sub>
 
@@ -320,7 +322,7 @@ Bunlar sözle değil, depoyla kazanıldı: 2026 Nisan'da ilk satır kodla başla
 
 <table>
 <tr>
-<td width="45%"><img src="docs/badge-master.svg" alt="Enes Öztürk — imzalı ustalık rozeti" width="310" /></td>
+<td width="45%"><img src="docs/badge-master.svg" alt="Enes Öztürk — imzalı ustalık görseli" width="310" /></td>
 <td width="55%" valign="top">
 
 | # | Başarı | Ne zaman |
@@ -334,10 +336,10 @@ Bunlar sözle değil, depoyla kazanıldı: 2026 Nisan'da ilk satır kodla başla
 | 🔐 | **Güvenlik odaklı** — rol bazlı yetki, 3 hatalı giriş kilidi, JWT | Kas 2026 |
 | 📊 | **Veri analitiği** — RFM segmentasyonu, satış & kredi riski tahmini | Kas 2026 |
 | 🌍 | **Topluluk** — 47 takipçi, 50 takip | 2026 |
-| 💎 | **Elmas mimar** — 4 premium proje, 20 özgün görsel, 4 elmas rozet; lint + build 0 / 0 | Kas 2026 |
-| 💎 | **Elmas koleksiyoncu** — 5 premium proje, 25 özgün görsel, 5 elmas rozet; lint + build 0 / 0 | Kas 2026 |
-| 💎 | **Elmas avcı** — 6 premium proje, 32 özgün görsel, 6 elmas rozet; lint + build 0 / 0 | Kas 2026 |
-| 💎 | **Elmas küratör** — 10 premium proje, 56 özgün görsel, 10 elmas rozet; lint + build 0 / 0 | Kas 2026 |
+| 🏆 | **Mimar** — 4 premium proje, 20 özgün görsel; lint + build 0 / 0 | Kas 2026 |
+| 🏆 | **Koleksiyoncu** — 5 premium proje, 25 özgün görsel; lint + build 0 / 0 | Kas 2026 |
+| 🏆 | **Avcı** — 6 premium proje, 32 özgün görsel; lint + build 0 / 0 | Kas 2026 |
+| 🏆 | **Küratör** — 10 premium proje, 56 özgün görsel; lint + build 0 / 0 | Kas 2026 |
 
 </td>
 </tr>
@@ -345,31 +347,31 @@ Bunlar sözle değil, depoyla kazanıldı: 2026 Nisan'da ilk satır kodla başla
 
 <div align="center">
 
-<img src="docs/badge-diamond-premium.svg" alt="Elmas Mimar — Enes Öztürk kazanılmış başarı rozeti" width="620" />
+<img src="docs/badge-diamond-premium.svg" alt="Mimar — Enes Öztürk başarı görseli" width="620" />
 
-<sub>💎 Yeni kazanılan rozet — dört premium projeden 20 özgün görsel ve dört ayrı elmas imza; her biri lint + build doğrulamasından geçti</sub>
-
-</div>
-
-<div align="center">
-
-<img src="docs/badge-master.svg" alt="Enes Öztürk — imzalı ustalık rozeti" width="230" />
+<sub>Yeni kazanılan başarı — dört premium proje, 20 özgün görsel; her biri lint + build doğrulamasından geçti</sub>
 
 </div>
 
 <div align="center">
 
-<img src="docs/badge-diamond-curator.svg" alt="Elmas Koleksiyoncu — Enes Öztürk kazanılmış başarı rozeti" width="660" />
-
-<sub>💎 Yeni kazanılan rozet — beş premium proje, 25 özgün görsel, 5 ayrı elmas imza; her biri lint + build doğrulamasından geçti</sub>
+<img src="docs/badge-master.svg" alt="Enes Öztürk — imzalı ustalık görseli" width="230" />
 
 </div>
 
 <div align="center">
 
-<img src="docs/badge-sovereign-hunter.svg" alt="Titan Avcısı — Enes Öztürk kazanılmış başarı rozeti" width="720" />
+<img src="docs/badge-diamond-curator.svg" alt="Koleksiyoncu — Enes Öztürk başarı görseli" width="660" />
 
-<sub>💎 Yeni kazanılan rozet — altı premium proje, 32 özgün görsel, yedi gerçek oyun karesi; her biri lint + build doğrulamasından geçti</sub>
+<sub>Yeni kazanılan başarı — beş premium proje, 25 özgün görsel; her biri lint + build doğrulamasından geçti</sub>
+
+</div>
+
+<div align="center">
+
+<img src="docs/badge-sovereign-hunter.svg" alt="Titan Avcısı — Enes Öztürk başarı görseli" width="720" />
+
+<sub>Yeni kazanılan başarı — altı premium proje, 32 özgün görsel, yedi gerçek oyun karesi; her biri lint + build doğrulamasından geçti</sub>
 
 </div>
 
