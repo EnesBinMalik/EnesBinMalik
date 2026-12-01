@@ -160,7 +160,7 @@
 <sub>Dokuzuncu premium proje eklendi: ÇOK BOYUTLU SATIŞ ANALİZİ — 180 işlem · 4 pivot · Pareto · simülatör</sub>
 <sub>Onuncu premium proje eklendi: ATÖLYE BÜTÇE SİSTEMİ — 14 malzeme · 20 hareket · 15 bütçe satırı</sub>
 
-<img src="docs/hediye-premium-2026.png" alt="Enes Öztürk premium seri 2026" width="100%" />
+<img src="docs/hediye-enes-ozturk-2026.png" alt="Enes Öztürk — büyük imza 2026" width="100%" />
 
 <table>
 <tr>
