@@ -155,6 +155,10 @@
 <sub>Özel olarak seçilmiş dört premium proje · her biri farklı elmas logolu rozet ve beş ayrı görselle · Enes Öztürk imzalı hediye / featured</sub>
 <sub>💎 Beşinci premium proje eklendi: Sovereign Dev-Suite v1.0 — 20 modül halkalı elmas rozet, beş ayrı gerçek ekran</sub>
 <sub>💎 Altıncı premium proje eklendi: TITAN-BREAKER: SOVEREIGN HUNTER — 5 bölge, 180 m titan, yedi gerçek kare</sub>
+<sub>💎 Yedinci premium proje eklendi: KAYSERİ TEKNİK SERVİS VERİTABANI — 3NF · 5 tablo · 41 alan · SQL laboratuvarı</sub>
+<sub>💎 Sekizinci premium proje eklendi: KOBİ ÖN MUHASEBE DEFTERİ — 5 sayfa · cari · fatura · nakit akışı</sub>
+<sub>💎 Dokuzuncu premium proje eklendi: ÇOK BOYUTLU SATIŞ ANALİZİ — 180 işlem · 4 pivot · Pareto · simülatör</sub>
+<sub>💎 Onuncu premium proje eklendi: ATÖLYE BÜTÇE SİSTEMİ — 14 malzeme · 20 hareket · 15 bütçe satırı</sub>
 
 <table>
 <tr>
@@ -209,9 +213,38 @@
 <sub>🎁 Altıncı elmas hediye — titan avı, zırh parçalama, sıfır HUD</sub>
 </td>
 </tr>
+<tr>
+<td align="center" width="50%">
+<a href="https://github.com/EnesBinMalik/kayseri-teknik-servis-veritabani"><img src="https://raw.githubusercontent.com/EnesBinMalik/kayseri-teknik-servis-veritabani/main/docs/01-kapak.png" width="400" alt="KAYSERİ TEKNİK SERVİS VERİTABANI — Enes Öztürk elmas imzalı kapak" /></a><br/>
+💎 <b>KAYSERİ TEKNİK SERVİS VERİTABANI</b><br/>
+<sub>3NF · 5 tablo · 41 alan · SQL laboratuvarı</sub><br/>
+<sub><a href="https://github.com/EnesBinMalik/kayseri-teknik-servis-veritabani">kaynak</a> · <img src="https://raw.githubusercontent.com/EnesBinMalik/kayseri-teknik-servis-veritabani/main/docs/rozet-enes-ozturk.png" width="150" alt="Beş kare yörüngeli elmas tamamlama mührü" /></sub>
+</td>
+<td align="center" width="50%">
+<a href="https://github.com/EnesBinMalik/kobi-muhasebe-cari-nakit-akisi-modeli"><img src="https://raw.githubusercontent.com/EnesBinMalik/kobi-muhasebe-cari-nakit-akisi-modeli/main/docs/01-kapak.png" width="400" alt="KOBİ ÖN MUHASEBE DEFTERİ — Enes Öztürk elmas imzalı kapak" /></a><br/>
+💎 <b>KOBİ ÖN MUHASEBE DEFTERİ</b><br/>
+<sub>5 sayfa · cari · fatura · nakit akışı</sub><br/>
+<sub><a href="https://github.com/EnesBinMalik/kobi-muhasebe-cari-nakit-akisi-modeli">kaynak</a> · <img src="https://raw.githubusercontent.com/EnesBinMalik/kobi-muhasebe-cari-nakit-akisi-modeli/main/docs/rozet-enes-ozturk.png" width="150" alt="Beş kare yörüngeli elmas tamamlama mührü" /></sub>
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+<a href="https://github.com/EnesBinMalik/cok-boyutlu-satis-operasyon-analiz-paneli"><img src="https://raw.githubusercontent.com/EnesBinMalik/cok-boyutlu-satis-operasyon-analiz-paneli/main/docs/01-kapak.png" width="400" alt="ÇOK BOYUTLU SATIŞ ANALİZİ — Enes Öztürk elmas imzalı kapak" /></a><br/>
+💎 <b>ÇOK BOYUTLU SATIŞ ANALİZİ</b><br/>
+<sub>180 işlem · 4 pivot · Pareto · simülatör</sub><br/>
+<sub><a href="https://github.com/EnesBinMalik/cok-boyutlu-satis-operasyon-analiz-paneli">kaynak</a> · <img src="https://raw.githubusercontent.com/EnesBinMalik/cok-boyutlu-satis-operasyon-analiz-paneli/main/docs/rozet-enes-ozturk.png" width="150" alt="Beş kare yörüngeli elmas tamamlama mührü" /></sub>
+</td>
+<td align="center" width="50%">
+<a href="https://github.com/EnesBinMalik/atolye-butce-malzeme-takip-sistemi"><img src="https://raw.githubusercontent.com/EnesBinMalik/atolye-butce-malzeme-takip-sistemi/main/docs/01-kapak.png" width="400" alt="ATÖLYE BÜTÇE SİSTEMİ — Enes Öztürk elmas imzalı kapak" /></a><br/>
+💎 <b>ATÖLYE BÜTÇE SİSTEMİ</b><br/>
+<sub>14 malzeme · 20 hareket · 15 bütçe satırı</sub><br/>
+<sub><a href="https://github.com/EnesBinMalik/atolye-butce-malzeme-takip-sistemi">kaynak</a> · <img src="https://raw.githubusercontent.com/EnesBinMalik/atolye-butce-malzeme-takip-sistemi/main/docs/rozet-enes-ozturk.png" width="150" alt="Beş kare yörüngeli elmas tamamlama mührü" /></sub>
+</td>
+</tr>
 </table>
 
 <sub>Dört farklı elmas motifi · dört ayrı palet · tek imza — © 2026 Enes Öztürk · Tüm hakları saklıdır</sub>
+<sub>Yeni dört elmas motifi · atlas / defter / pivot / hesaplama · beş kare yörüngeli mühür · tek imza — © 2026 Enes Öztürk · Tüm hakları saklıdır</sub>
 <sub>Beşinci elmas motifi: 20 modül halkası · pirinç altın + fosforlu yeşil · tek imza — © 2026 Enes Öztürk</sub>
 <sub>Altıncı elmas motifi: yedi kare yörüngesi · kırık elmas mühür · pirinç altın + kırmızı · tek imza — © 2026 Enes Öztürk</sub>
 
@@ -304,6 +337,7 @@ Bunlar sözle değil, depoyla kazanıldı: 2026 Nisan'da ilk satır kodla başla
 | 💎 | **Elmas mimar** — 4 premium proje, 20 özgün görsel, 4 elmas rozet; lint + build 0 / 0 | Kas 2026 |
 | 💎 | **Elmas koleksiyoncu** — 5 premium proje, 25 özgün görsel, 5 elmas rozet; lint + build 0 / 0 | Kas 2026 |
 | 💎 | **Elmas avcı** — 6 premium proje, 32 özgün görsel, 6 elmas rozet; lint + build 0 / 0 | Kas 2026 |
+| 💎 | **Elmas küratör** — 10 premium proje, 56 özgün görsel, 10 elmas rozet; lint + build 0 / 0 | Kas 2026 |
 
 </td>
 </tr>
